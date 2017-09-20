@@ -11,3 +11,5 @@
 [9/16/2017] Added striker weapons, fixed some bugs, and modified the enhancement formula as it was not actually working as I intended it to.
 
 [9/19/2017] Fixed a bug with accessories not working, as well as a fix for failstacks not working as intended yet again. I do apologize for all the mess I've been causing. I've yet to find accurate values for the enhancement simulator to use so changes will continue. Suggestions are welcomed.
+
+[9/20/2017] Trying a new way for generating random numbers. To address and clarify, I nerfed the number you generate to enhance by 30% if it's a liverto, and 40% for anything beyond (this includes accessories) based on the numbers from the korean data sheet.
