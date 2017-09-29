@@ -14,4 +14,4 @@
 
 [9/20/2017] Trying a new way for generating random numbers. To address and clarify, I nerfed the number you generate to enhance by ~~30%~~ if it's a liverto, and ~~40%~~ for anything beyond (this includes accessories) based on the numbers from the korean data sheet.
 
-[9/28/2017] Fixed a bug with TRI->TET always failing. Excluded PRI+ enhancement ranks from the nerf. Lowered nerf on the korean data sheet enhancement rates to 10% if it's a liverto, and 20% for anything beyond (this includes accessories).
+[9/28/2017] Fixed a bug with TRI->TET always failing. Excluded PRI+ enhancement ranks from the nerf. Lowered nerf on the korean data sheet enhancement rates to 10% if it's a liverto, and 20% for anything beyond ~~(this includes accessories)~~ not including accessories.
