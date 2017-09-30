@@ -12,6 +12,6 @@
 
 [9/19/2017] Fixed a bug with accessories not working, as well as a fix for failstacks not working as intended yet again. I do apologize for all the mess I've been causing. I've yet to find accurate values for the enhancement simulator to use so changes will continue. Suggestions are welcomed.
 
-[9/20/2017] Trying a new way for generating random numbers. To address and clarify, I nerfed the number you generate to enhance by ~~30%~~ if it's a liverto, and ~~40%~~ for anything beyond (this includes accessories) based on the numbers from the korean data sheet.
+[9/20/2017] Trying a new way for generating random numbers. To address and clarify, I nerfed the number you generate to enhance by 30% if it's a liverto, and 40% for anything beyond (this includes accessories) based on the numbers from the korean data sheet.
 
-[9/28/2017] Fixed a bug with TRI->TET always failing. Excluded PRI+ enhancement ranks from the nerf. Lowered nerf on the korean data sheet enhancement rates to 10% if it's a liverto, and 20% for anything beyond ~~(this includes accessories)~~ not including accessories.
+[9/28/2017] Fixed a bug with TRI->TET always failing. Excluded PRI+ enhancement ranks from the nerf. ~~Lowered nerf on the korean data sheet enhancement rates to 10% if it's a liverto, and 20% for anything beyond (this includes accessories) not including accessories.~~
